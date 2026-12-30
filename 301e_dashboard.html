@@ -169,7 +169,7 @@ input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px}
     <div class="nav-sec">Planning &amp; analysis</div>
     <button onclick="showPage('advisor',this)"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>Health Analysis</button>
     <button onclick="showPage('fy26',this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg>FY27 Forecast</button>
-    <button onclick="showPage('fy27',this);fcRecalc27()"><svg viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>FY28 Planning</button>
+    <button onclick="showPage('fy27',this);fcRecalc27()"><svg viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>FY28 Budget</button>
     <button onclick="showPage('vendors',this)"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg>Vendor Register</button>
     <div class="nav-sec">Deep dives</div>
     <button onclick="showPage('ll11',this)"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="1.5"/><line x1="9" y1="6" x2="9" y2="6.01"/><line x1="15" y1="6" x2="15" y2="6.01"/><line x1="9" y1="10" x2="9" y2="10.01"/><line x1="15" y1="10" x2="15" y2="10.01"/><line x1="9" y1="14" x2="9" y2="14.01"/><line x1="15" y1="14" x2="15" y2="14.01"/><path d="M10 22v-4h4v4"/></svg>LL11 Tracking</button>
@@ -245,11 +245,11 @@ input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px}
     <table><thead><tr><th style="width:24%">Item</th><th>Context</th><th style="width:32%">Action</th><th>Type</th></tr></thead><tbody>
       <tr><td><strong>Legal fees ($125,577 incurred)</strong></td><td>$96,484 paid + $29,093 open. The bankruptcy matter is $99,845 of the total (80%).</td><td>Confirm how much is recoverable and when, and ask Braverman for a cost-to-complete.</td><td><span class="pill pr">Action</span></td></tr>
       <tr><td><strong>Unpaid November maintenance ($5,948)</strong></td><td>One account; still unpaid on Halstead's 12/9 aging, when it owed $11,913 incl. December.</td><td>Ask Halstead for payment status and next steps under the late-payment policy.</td><td><span class="pill pr">Action</span></td></tr>
-      <tr><td><strong>Swiftlane coding ($11,678)</strong></td><td>Paid 10/7 from operating, coded to security contract (repairs).</td><td>Confirm which charge recurs, and reclassify hardware and installation to capital.</td><td><span class="pill pb">Confirm</span></td></tr>
+      <tr><td><strong>Swiftlane coding ($11,678)</strong></td><td>Paid 10/7 from operating, coded to security contract (repairs).</td><td>Only the $2,303 subscription should recur: the $4,573 "annual license" matches the order's $4,200 installation charge plus tax. Ask Halstead to recode hardware and installation to capital.</td><td><span class="pill pb">Confirm</span></td></tr>
       <tr><td><strong>Chimney project ($4,425)</strong></td><td>Paid 11/18 from operating; coded to a capital chimney project.</td><td>Decide whether to reimburse operating from IDB MM, and confirm chargebacks to units.</td><td><span class="pill pb">Confirm</span></td></tr>
       <tr><td><strong>LL11: APP7 + next FISP cycle</strong></td><td>No MSS draw since Mar 2026. Neighbor access agreements are complete, pending insurance review. The $4,000 FISP Cycle 10A invoice has dropped out of open AP.</td><td>Ask Halstead / MSS for APP7 timing; confirm Cycle 10 scope, budget and invoice status.</td><td><span class="pill pr">Action</span></td></tr>
       <tr><td><strong>Insurance renewal</strong></td><td>The Travelers liability policy expires 12/31/2026. $25,678 of the insurance budget is unspent.</td><td>Get written confirmation that renewal is bound, plus the full policy schedule.</td><td><span class="pill pr">Action</span></td></tr>
-      <tr><td><strong>FY28 maintenance rate</strong></td><td>Billing $74,783/mo (~$4,674/unit avg). FY27 spending is running ahead of budget.</td><td>Run scenarios in FY28 Planning; vote for Feb 2027.</td><td><span class="pill pw">Vote</span></td></tr>
+      <tr><td><strong>FY28 maintenance rate</strong></td><td>Billing $74,783/mo (~$4,674/unit avg). FY27 spending is running ahead of budget.</td><td>Run scenarios in the FY28 Budget tab; vote for Feb 2027.</td><td><span class="pill pw">Vote</span></td></tr>
     </tbody></table>
   </div>
 
@@ -542,7 +542,7 @@ input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px}
 <!-- ===== FY26 FORECAST ===== -->
 <div id="fy26" class="page">
   <div class="page-head"><div><h1>FY27 Forecast</h1><p>Cash projection to FY27 year-end (Dec 2026 – Jan 2027) with capital project toggles</p></div><span class="period">Nov 30, 2026</span></div>
-    <div class="alert ai"><div>2-month forward projection from Nov 2026 actuals through FY27 year-end. Toggle capital projects on/off to model their impact. All figures are estimates; actuals replace them as MRI reports arrive. The Jan 2027 close feeds the FY28 Planning tab.</div></div>
+    <div class="alert ai"><div>2-month forward projection from Nov 2026 actuals through FY27 year-end. Toggle capital projects on/off to model their impact. All figures are estimates; actuals replace them as MRI reports arrive. The Jan 2027 close feeds the FY28 Budget tab.</div></div>
     <div class="kpi-grid">
       <div class="kpi"><div class="lbl">Opening Cash (Dec 1)</div><div class="val">$643,349</div><div class="sub">Nov 2026 close · all accounts</div></div>
       <div class="kpi"><div class="lbl">Projected Jan 2027 Close</div><div class="val" style="color:var(--accent)" id="fc26-kpi-total">—</div><div class="sub" id="fc26-kpi-sub">Calculating…</div></div>
@@ -610,46 +610,84 @@ input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px}
 
 <!-- ===== FY28 PLANNING ===== -->
 <div id="fy27" class="page">
-  <div class="page-head"><div><h1>FY28 Planning</h1><p>Budget assumptions → monthly cash → required maintenance rate</p></div><span class="period">Nov 30, 2026</span></div>
-    <div class="alert ai"><div>Set FY28 budget assumptions → model monthly cash position → see the maintenance rate required to keep cash above the target buffer. Starting cash = projected Jan 2027 close (FY27 year-end) from the FY27 Forecast tab. <strong>FY runs Feb–Jan · FY27 = Feb 2026–Jan 2027 (current) · FY28 = Feb 2027–Jan 2028 (planning year).</strong></div></div>
+  <div class="page-head"><div><h1>FY28 Budget <span class="pill pw" style="vertical-align:middle">First draft</span></h1><p>Feb 2027 – Jan 2028 · draft for board discussion, not approved</p></div><span class="period">Inputs to Dec 29, 2026</span></div>
+    <div class="alert ai"><div>Set FY28 budget assumptions → model monthly cash position → see the maintenance rate needed to break even. Starting cash = projected Jan 2027 close (FY27 year-end) from the FY27 Forecast tab. <strong>FY runs Feb–Jan · FY27 = Feb 2026–Jan 2027 (current) · FY28 = Feb 2027–Jan 2028 (planning year).</strong></div></div>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="lbl">Draft Expenses</div><div class="val" id="b28-exp">—</div><div class="sub" id="b28-exp-sub"></div></div>
+      <div class="kpi"><div class="lbl">Income at Current Rate</div><div class="val" id="b28-inc">—</div><div class="sub">Maintenance $74,783/mo + other</div></div>
+      <div class="kpi"><div class="lbl" id="b28-gap-lbl">Shortfall</div><div class="val" id="b28-gap">—</div><div class="sub">Before capital or reserve funding</div></div>
+      <div class="kpi"><div class="lbl">Break-even Increase</div><div class="val" id="b28-be">—</div><div class="sub" id="b28-be-sub"></div></div>
+    </div>
+    <div class="card">
+      <h3>Draft Budget by Line <span>FY28 column follows the assumptions below</span></h3>
+      <div style="overflow-x:auto"><table style="min-width:900px"><thead><tr><th>Line and basis</th><th class="r">FY26 Actual</th><th class="r">FY27 Budget</th><th class="r">FY27 YTD Nov</th><th class="r">FY27 Forecast</th><th class="r">FY28 Draft</th><th class="r">vs FY27 Budget</th><th>Status</th></tr></thead>
+      <tbody id="b28-tbody"></tbody></table></div>
+      <details class="more"><summary>Notes &amp; methodology</summary><p class="note"><strong>FY27 forecast</strong> = actuals through November + budget for Dec–Jan + the open $29,093 legal invoice. <strong>Real estate tax:</strong> one payment on the 2026/27 bill (April 2027, ~$93,263 after the rate adjustment) plus three on the 2027/28 bill. The 2027/28 taxable value of $3,141,500 is an estimate, not a Halstead or City figure: the City phases assessment changes in over five years, so earlier increases still feed through even if the new assessment is flat. If the assessment moves 10% either way, FY28 tax moves ~$7K. With no phase-in at all, FY28 tax would be ~$373K. <strong>Debt service</strong> is interest-only. Capital projects and reserve contributions are excluded, and no 5C recovery is assumed.</p></details>
+    </div>
+    <div class="card">
+      <h3>Budget Inputs Tracker <span>Halstead / Terra response of Dec 29, 2026, and what is still open</span></h3>
+      <table><thead><tr><th>Input</th><th>What we have</th><th>Still needed</th><th>Status</th></tr></thead><tbody>
+        <tr><td><strong>Real estate tax</strong></td><td>12.423% rate, matching NYC Finance's 2026/27 Class 2 rate</td><td>2027/28 assessment (tentative roll normally published mid-January); certiorari status</td><td><span class="pill pb">Partial</span></td></tr>
+        <tr><td><strong>Insurance</strong></td><td>+10%</td><td>Policy schedule and the premium the 10% applies to. Net insurance cost was $23 in FY26 and is $7,122 so far in FY27, against budgets of ~$32K. Also proof the 12/31 renewals are bound</td><td><span class="pill pb">Partial</span></td></tr>
+        <tr><td><strong>Utilities</strong></td><td>Nothing yet; Aurora to provide a schedule</td><td>Aurora schedule: gas, electricity, water</td><td><span class="pill pw">Awaiting</span></td></tr>
+        <tr><td><strong>Management fee</strong></td><td>Nothing yet; Halstead to provide</td><td>FY28 fee and any escalator</td><td><span class="pill pw">Awaiting</span></td></tr>
+        <tr><td><strong>Service contracts</strong></td><td>Swiftlane order: $2,115/yr + tax, renews annually at then-current rates</td><td>Elevator, pest control and sidewalk bridge: renewal dates and escalators</td><td><span class="pill pr">Not received</span></td></tr>
+        <tr><td><strong>Legal / 5C</strong></td><td>$35,000 planning figure</td><td>5C fee agreement; counsel's cost to complete</td><td><span class="pill pr">Not received</span></td></tr>
+        <tr><td><strong>Mortgage</strong></td><td>$111,625/yr interest</td><td>Lender terms confirming interest-only through FY28</td><td><span class="pill pr">Not received</span></td></tr>
+        <tr><td><strong>Capital plan</strong></td><td>None in the budget</td><td>Cowley's list of capital and compliance work, with estimates</td><td><span class="pill pr">Not received</span></td></tr>
+        <tr><td><strong>Wages and maintenance</strong></td><td>Shown at current levels</td><td>Board decisions, ahead of Feb 1</td><td><span class="pill pm">Board</span></td></tr>
+      </tbody></table>
+    </div>
     <div style="display:none" id="fc27-rate"></div>
     <div style="display:none" id="fc27-total"></div>
     <div style="display:none" id="fc27-floor"></div>
     <div style="display:none" id="fc27-delta"></div>
     <div class="card">
-      <h3>FY28 Budget Assumptions <span>Adjust each driver — maintenance rate and projection update automatically</span></h3>
+      <h3>FY28 Budget Assumptions <span>Change any driver; the budget, cash projection and rates update automatically</span></h3>
       <div class="fc-assumption-grid">
         <div class="fc-assumption">
-          <div class="fa-label">RE Tax</div><div class="fa-current">Current: ~$375,000/yr</div>
-          <div style="display:flex;align-items:center;gap:8px"><input type="range" id="fa-retax" min="-5" max="10" value="3" step="0.5" oninput="fcUpdateLabel('retax');fcRecalc27()"><span style="font-size:12px;font-weight:700;min-width:45px;text-align:right;color:var(--warn)" id="fal-retax">+3.0%</span></div>
-          <div style="font-size:10px;color:var(--muted);margin-top:3px">Est. FY28: <span id="fae-retax">$386,250</span></div>
+          <div class="fa-label">Real Estate Tax</div><div class="fa-current">Halstead: 12.423% rate. 2026/27 taxable value is $3,006,770 (NYC Finance); 2027/28 below is an estimate</div>
+          <div style="display:flex;align-items:center;gap:8px;margin-top:4px"><input type="number" id="fa-taxrate" value="12.423" step="0.001" oninput="fcRecalc27()" style="background:var(--surface);border:1px solid var(--border);border-radius:5px;color:var(--text);padding:4px 7px;font-size:12px;width:100px"><span style="font-size:11px;color:var(--muted)">% tax rate</span></div><div style="display:flex;align-items:center;gap:8px;margin-top:4px"><input type="number" id="fa-av" value="3141500" step="1000" oninput="fcRecalc27()" style="background:var(--surface);border:1px solid var(--border);border-radius:5px;color:var(--text);padding:4px 7px;font-size:12px;width:100px"><span style="font-size:11px;color:var(--muted)">$ 2027/28 taxable value</span></div><div style="font-size:10px;color:var(--muted);margin-top:5px">Draft FY28: <span id="fae-retax"></span></div>
         </div>
         <div class="fc-assumption">
-          <div class="fa-label">Payroll &amp; Benefits</div><div class="fa-current">Current: ~$159,000/yr</div>
-          <div style="display:flex;align-items:center;gap:8px"><input type="range" id="fa-payroll" min="-5" max="15" value="3" step="0.5" oninput="fcUpdateLabel('payroll');fcRecalc27()"><span style="font-size:12px;font-weight:700;min-width:45px;text-align:right;color:var(--warn)" id="fal-payroll">+3.0%</span></div>
-          <div style="font-size:10px;color:var(--muted);margin-top:3px">Est. FY28: <span id="fae-payroll">$163,770</span></div>
+          <div class="fa-label">Insurance</div><div class="fa-current">Halstead: +10%. Applied to the FY27 budget of $32,800</div>
+          <div style="display:flex;align-items:center;gap:8px"><input type="range" id="fa-ins" min="-5" max="30" value="10" step="1" oninput="fcUpdateLabel('ins');fcRecalc27()"><span style="font-size:12px;font-weight:700;min-width:45px;text-align:right" id="fal-ins"></span></div><div style="font-size:10px;color:var(--muted);margin-top:5px">Draft FY28: <span id="fae-ins"></span></div>
         </div>
         <div class="fc-assumption">
-          <div class="fa-label">Doorman — Additional Raise ($/yr)</div><div class="fa-current">On top of % change above</div>
-          <div style="display:flex;align-items:center;gap:8px;margin-top:4px"><input type="number" id="fa-doorman" value="0" oninput="fcRecalc27()" style="background:var(--surface);border:1px solid var(--border);border-radius:5px;color:var(--text);padding:4px 7px;font-size:12px;width:90px"><span style="font-size:11px;color:var(--muted)">$/yr</span></div>
+          <div class="fa-label">Payroll &amp; Benefits</div><div class="fa-current">FY27 budget $169,362: full staffing at current wages</div>
+          <div style="display:flex;align-items:center;gap:8px"><input type="range" id="fa-payroll" min="-5" max="15" value="0" step="0.5" oninput="fcUpdateLabel('payroll');fcRecalc27()"><span style="font-size:12px;font-weight:700;min-width:45px;text-align:right" id="fal-payroll"></span></div><div style="font-size:10px;color:var(--muted);margin-top:5px">Draft FY28: <span id="fae-payroll"></span></div>
         </div>
         <div class="fc-assumption">
-          <div class="fa-label">Utilities</div><div class="fa-current">Current: ~$105,000/yr</div>
-          <div style="display:flex;align-items:center;gap:8px"><input type="range" id="fa-util" min="-5" max="15" value="5" step="0.5" oninput="fcUpdateLabel('util');fcRecalc27()"><span style="font-size:12px;font-weight:700;min-width:45px;text-align:right;color:var(--warn)" id="fal-util">+5.0%</span></div>
-          <div style="font-size:10px;color:var(--muted);margin-top:3px">Est. FY28: <span id="fae-util">$110,250</span></div>
+          <div class="fa-label">Staff Raises ($/yr)</div><div class="fa-current">Board decision · on top of the line above · include payroll tax</div>
+          <div style="display:flex;align-items:center;gap:8px;margin-top:4px"><input type="number" id="fa-doorman" value="0"  oninput="fcRecalc27()" style="background:var(--surface);border:1px solid var(--border);border-radius:5px;color:var(--text);padding:4px 7px;font-size:12px;width:100px"><span style="font-size:11px;color:var(--muted)">$/yr</span></div>
         </div>
         <div class="fc-assumption">
-          <div class="fa-label">Admin &amp; Legal (Normalized)</div><div class="fa-current">FY27: $162,241 YTD through Nov (legal $96,484). FY28 default $99K = mgmt fee $45K + legal $35K + accounting $6K + other admin ~$13K</div>
-          <div style="display:flex;align-items:center;gap:8px;margin-top:4px"><input type="number" id="fa-legal" value="99000" oninput="fcRecalc27()" style="background:var(--surface);border:1px solid var(--border);border-radius:5px;color:var(--text);padding:4px 7px;font-size:12px;width:90px"><span style="font-size:11px;color:var(--muted)">$/yr</span></div>
+          <div class="fa-label">Utilities</div><div class="fa-current">Awaiting schedule from Aurora. Base is the FY26 actual, $105,000; FY27 is heading for ~$95K</div>
+          <div style="display:flex;align-items:center;gap:8px"><input type="range" id="fa-util" min="-15" max="15" value="5" step="0.5" oninput="fcUpdateLabel('util');fcRecalc27()"><span style="font-size:12px;font-weight:700;min-width:45px;text-align:right" id="fal-util"></span></div><div style="font-size:10px;color:var(--muted);margin-top:5px">Draft FY28: <span id="fae-util"></span></div>
         </div>
         <div class="fc-assumption">
-          <div class="fa-label">Repairs &amp; Maintenance</div><div class="fa-current">FY27 budget $32,150 · YTD $49,008 (incl. Swiftlane $11,678); confirm the recurring intercom subscription</div>
-          <div style="display:flex;align-items:center;gap:8px"><input type="range" id="fa-rm" min="-20" max="30" value="0" step="1" oninput="fcUpdateLabel('rm');fcRecalc27()"><span style="font-size:12px;font-weight:700;min-width:45px;text-align:right" id="fal-rm">+0%</span></div>
-          <div style="font-size:10px;color:var(--muted);margin-top:3px">Est. FY28: <span id="fae-rm">$32,000</span></div>
+          <div class="fa-label">Management Fee</div><div class="fa-current">Awaiting Halstead. Held at $3,750/mo</div>
+          <div style="display:flex;align-items:center;gap:8px;margin-top:4px"><input type="number" id="fa-mgmt" value="45000"  oninput="fcRecalc27()" style="background:var(--surface);border:1px solid var(--border);border-radius:5px;color:var(--text);padding:4px 7px;font-size:12px;width:100px"><span style="font-size:11px;color:var(--muted)">$/yr</span></div>
         </div>
         <div class="fc-assumption">
-          <div class="fa-label">Insurance, Supplies &amp; Corp. Taxes</div><div class="fa-current">FY27 budget: insurance $32,800 + supplies $4,200 + corp. taxes $1,200</div>
-          <div style="display:flex;align-items:center;gap:8px;margin-top:4px"><input type="number" id="fa-other" value="38200" oninput="fcRecalc27()" style="background:var(--surface);border:1px solid var(--border);border-radius:5px;color:var(--text);padding:4px 7px;font-size:12px;width:90px"><span style="font-size:11px;color:var(--muted)">$/yr</span></div>
+          <div class="fa-label">Legal</div><div class="fa-current">Planning figure, before any 5C recovery. FY27: $96,484 paid through Nov</div>
+          <div style="display:flex;align-items:center;gap:8px;margin-top:4px"><input type="number" id="fa-legal" value="35000"  oninput="fcRecalc27()" style="background:var(--surface);border:1px solid var(--border);border-radius:5px;color:var(--text);padding:4px 7px;font-size:12px;width:100px"><span style="font-size:11px;color:var(--muted)">$/yr</span></div>
+        </div>
+        <div class="fc-assumption">
+          <div class="fa-label">Other Professional &amp; Admin</div><div class="fa-current">Accounting $6,000 + engineering $10,000 + misc. $12,650 + phone $400</div>
+          <div style="display:flex;align-items:center;gap:8px;margin-top:4px"><input type="number" id="fa-admin" value="29050"  oninput="fcRecalc27()" style="background:var(--surface);border:1px solid var(--border);border-radius:5px;color:var(--text);padding:4px 7px;font-size:12px;width:100px"><span style="font-size:11px;color:var(--muted)">$/yr</span></div>
+        </div>
+        <div class="fc-assumption">
+          <div class="fa-label">Repairs &amp; Maintenance</div><div class="fa-current">FY27 budget $32,150 + Swiftlane subscription $2,303</div>
+          <div style="display:flex;align-items:center;gap:8px"><input type="range" id="fa-rm" min="-20" max="50" value="0" step="1" oninput="fcUpdateLabel('rm');fcRecalc27()"><span style="font-size:12px;font-weight:700;min-width:45px;text-align:right" id="fal-rm"></span></div><div style="font-size:10px;color:var(--muted);margin-top:5px">Draft FY28: <span id="fae-rm"></span></div>
+        </div>
+        <div class="fc-assumption">
+          <div class="fa-label">Supplies &amp; Corp. Taxes</div><div class="fa-current">FY27 budget: $4,200 + $1,200</div>
+          <div style="display:flex;align-items:center;gap:8px;margin-top:4px"><input type="number" id="fa-other" value="5400"  oninput="fcRecalc27()" style="background:var(--surface);border:1px solid var(--border);border-radius:5px;color:var(--text);padding:4px 7px;font-size:12px;width:100px"><span style="font-size:11px;color:var(--muted)">$/yr</span></div>
+        </div>
+        <div class="fc-assumption">
+          <div class="fa-label">Other Income</div><div class="fa-current">FY27 averages ~$2,500/mo, incl. one-offs. FY27 budget was $11,900/yr</div>
+          <div style="display:flex;align-items:center;gap:8px;margin-top:4px"><input type="number" id="fa-otherinc" value="2500"  oninput="fcRecalc27()" style="background:var(--surface);border:1px solid var(--border);border-radius:5px;color:var(--text);padding:4px 7px;font-size:12px;width:100px"><span style="font-size:11px;color:var(--muted)">$/mo</span></div>
         </div>
         <div class="fc-assumption">
           <div class="fa-label">Capital Projects — FY28 Additional</div><div class="fa-current">One-time · funded from IDB MM</div>
@@ -670,7 +708,7 @@ input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px}
       </div>
     </div>
     <div class="card">
-      <h3>FY28 Monthly Cash Projection <span>Feb 2027 – Jan 2028 · dashed = minimum buffer target</span></h3>
+      <h3>FY28 Monthly Cash Projection <span>Feb 2027 – Jan 2028 · at today's maintenance rate · dashed = minimum buffer target</span></h3>
       <div style="position:relative;height:200px"><canvas id="fc27chart"></canvas></div>
       <div style="display:flex;gap:14px;font-size:11px;color:var(--muted);margin-top:8px">
         <span><span style="display:inline-block;width:10px;height:10px;background:#4f8ef7;border-radius:2px;margin-right:4px"></span>Total Cash</span>
@@ -679,16 +717,10 @@ input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px}
       </div>
     </div>
     <div class="card">
-      <h3>FY28 Budget Summary</h3>
-      <table><thead><tr><th>Category</th><th class="r">FY27 Baseline (est.)</th><th class="r">FY28 Projected</th><th class="r">Change</th><th class="r">$/unit/mo</th></tr></thead>
-      <tbody id="fc27-budget-tbody"></tbody></table>
-      <details class="more"><summary>Notes &amp; methodology</summary><p class="note">Debt service fixed at $111,625/yr (interest-only) through Jan 2033 mortgage maturity. FY27 baseline column uses FY27 budget or run-rate estimates; FY27 actual admin is running well above budget because of legal. Intercom ongoing monthly fee (if carried from FY27 Forecast) included in admin line.</p></details>
-    </div>
-    <div class="card">
       <h3>Maintenance Rate Scenarios</h3>
       <table><thead><tr><th>Scenario</th><th class="r">$/unit/mo</th><th class="r">Total Monthly</th><th class="r">Annual/unit</th><th class="r">Year-end Cash (est.)</th><th>vs Buffer</th></tr></thead>
       <tbody id="fc27-scenario-tbody"></tbody></table>
-      <p class="note">Year-end cash = projected Jan 2028 (FY28 year-end) total across all accounts. Annual increases of 3–5% are generally easier for shareholders to absorb than periodic large jumps. Use buffer target to set the floor. Year-end cash includes the capital fund, covenant reserve and tax escrow, so "Above buffer" does not mean operations break even: at the current rate the default assumptions run ~$14K short. The "Required" rate only shows how far cash could be drawn down to the buffer; it is not a recommendation. LL11 retainage ($29,326), expected after January, is not included.</p>
+      <p class="note">Year-end cash = projected Jan 2028 (FY28 year-end) total across all accounts. Annual increases of 3–5% are generally easier for shareholders to absorb than periodic large jumps. Use buffer target to set the floor. Year-end cash includes the capital fund, covenant reserve and tax escrow, so "Above buffer" does not mean operations break even: the Break-even row is the rate at which income covers the draft budget. The "Draws cash down to buffer" row only shows how far cash could fall; it is not a recommendation. LL11 retainage ($29,326), expected after January, is not included.</p>
     </div>
 </div>
 
@@ -714,13 +746,13 @@ input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px}
 
   <div class="obs-card" style="border-left-color:var(--warn)"><strong>One Account Unpaid for November</strong><p style="font-size:12px;color:var(--muted);margin-top:4px">One account did not pay its November maintenance ($5,948). MRI still reports total AR as a $585 credit because another account prepaid December. Halstead's 12/9 aging showed the account owing $11,913, with November past 30 days. Ask Halstead what contact has been made.</p></div>
 
-  <div class="obs-card" style="border-left-color:var(--accent)"><strong>Housekeeping With Halstead</strong><p style="font-size:12px;color:var(--muted);margin-top:4px">(1) Cowley's $4,000 FISP Cycle 10A invoice was open in October but is neither paid nor open in November; a separate $2,881.25 Cowley invoice (11/1) was paid and coded to operating. (2) The $4,425 chimney invoice was coded to capital but paid from operating. (3) A $250 energy-benchmarking invoice dated 5/1/2025 was paid 11/6/2026. (4) Swiftlane's October invoices need their recurring and one-time parts confirmed, and the hardware recoded to capital. (5) Still open from October: $1,444.74 misc. labor, the $375 document-retention charge, Jack Jaffa's billing change and the $864 Cowley difference. (6) Aged AP: CC Controlled Combustion (8+ months). (7) The ledger is marked as an open period, so November figures could still change.</p></div>
+  <div class="obs-card" style="border-left-color:var(--accent)"><strong>Housekeeping With Halstead</strong><p style="font-size:12px;color:var(--muted);margin-top:4px">(1) Cowley's $4,000 FISP Cycle 10A invoice was open in October but is neither paid nor open in November; a separate $2,881.25 Cowley invoice (11/1) was paid and coded to operating. (2) The $4,425 chimney invoice was coded to capital but paid from operating. (3) A $250 energy-benchmarking invoice dated 5/1/2025 was paid 11/6/2026. (4) Swiftlane's $4,573 "annual license" appears to be the installation charge; recode it and the hardware to capital. (5) Still open from October: $1,444.74 misc. labor, the $375 document-retention charge, Jack Jaffa's billing change and the $864 Cowley difference. (6) Aged AP: CC Controlled Combustion (8+ months). (7) The ledger is marked as an open period, so November figures could still change.</p></div>
 
   <div class="section-head">3 — Forward Looking</div>
   <div class="fwd-grid">
   <div class="fwd-card priority">
     <h4>FY28 Maintenance Rate Decision</h4>
-    <p>Billing averages ~$4,674/unit/mo ($74,783 total). FY27 is on track to finish ~$140K over budget, mostly legal and repairs. Payroll and utilities are under. Build FY28 from realistic run-rates: legal still active, intercom subscription (confirm amount), insurance renewal. Then use the FY28 Planning tab. A 3–5% increase is easiest to absorb. At today's rate, the default FY28 assumptions run ~$14K short before any capital spending, so holding flat means drawing on reserves.</p>
+    <p>Billing averages ~$4,674/unit/mo ($74,783 total). FY27 is on track to finish ~$140K over budget, mostly legal and repairs. Payroll and utilities are under. The first FY28 draft (see the FY28 Budget tab) runs ~$35K short at today's rate, so break-even needs a ~3.9% increase before any capital or reserve funding. Utilities, the management fee and the insurance base are still unconfirmed.</p>
   </div>
   <div class="fwd-card priority">
     <h4>Capital Fund Runway After LL11</h4>
@@ -732,7 +764,7 @@ input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px}
   </div>
   <div class="fwd-card watch">
     <h4>LL97 Carbon Emissions — Plan Ahead</h4>
-    <p>Local Law 97 emissions caps tighten in 2030. 301-52 heats with gas (~$54K/yr budget). LL97 filing work has started ($3,214, Jul 2026). Recommend an energy audit while the engineer is engaged, and model heavier work as a capital project in FY28 Planning.</p>
+    <p>Local Law 97 emissions caps tighten in 2030. 301-52 heats with gas (~$54K/yr budget). LL97 filing work has started ($3,214, Jul 2026). Recommend an energy audit while the engineer is engaged, and model heavier work as a capital project in the FY28 Budget tab.</p>
   </div>
   <div class="fwd-card opportunity">
     <h4>Flagstar Covenant Account Yield</h4>
@@ -776,7 +808,7 @@ input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px}
         <tr><td><strong>Travelers (liability) &amp; other carriers</strong></td><td>Insurance</td><td class="r muted">—</td><td class="r ">~$32,800</td><td>Annual</td><td><span class="pill pr">Confirm renewal by 12/31</span></td><td>Liability policy runs 12/31/2025–12/31/2026 ($5,548, paid Feb with a $10 late fee). FY27 YTD $7,122 vs $32,800 budget; ~$25.7K still budgeted. Get the full policy schedule.</td></tr>
         <tr><td><strong>Mackoul Risk Solutions</strong></td><td>Insurance</td><td class="r muted">—</td><td class="r ">$1,564</td><td>Annual</td><td><span class="pill pb">Review — confirm coverage terms</span></td><td>Pollution liability renewal paid Aug 2026.</td></tr>
         <tr style="background:rgba(47,111,237,.03)"><td colspan="7" style="font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);padding:6px 9px;font-weight:700">Security / Intercom</td></tr>
-        <tr><td><strong>Swiftlane, Inc.</strong></td><td>Security / Intercom</td><td class="r muted">—</td><td class="r ">~$11,700+</td><td>Annual (TBC)</td><td><span class="pill pb">Review — recurring vs one-time</span></td><td>Contract signed Oct 2026. Paid Oct: intercom $4,802.75 + annual license $4,572.75 + subscription $2,302.71, coded to security contract (repairs). Confirm which charge recurs, and recode hardware and installation to capital.</td></tr>
+        <tr><td><strong>Swiftlane, Inc.</strong></td><td>Security / Intercom</td><td class="r muted">—</td><td class="r ">~$11,700+</td><td>Annual: ~$2,303</td><td><span class="pill pb">Recode one-time costs</span></td><td>Contract signed Oct 2026. Paid Oct: intercom $4,802.75 + annual license $4,572.75 + subscription $2,302.71, coded to security contract (repairs). The "annual license" matches the order's $4,200 installation charge plus tax, so only the subscription should recur. Recode hardware and installation to capital.</td></tr>
         <tr><td><strong>DFH Security Systems</strong></td><td>LL11 / Site protection</td><td class="r ">$1,259</td><td class="r ">~$12,000 est.</td><td>Project-based</td><td><span class="pill pm">Routine</span></td><td>Sidewalk bridge rental; the 6/24/26 invoice ($1,258.60) was paid 11/3.</td></tr>
         <tr style="background:rgba(47,111,237,.03)"><td colspan="7" style="font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);padding:6px 9px;font-weight:700">Capital Projects</td></tr>
         <tr><td><strong>Chimney Professionals (Michael Galper Inc.)</strong></td><td>Capital / Chimney</td><td class="r ">$4,425</td><td class="r ">$4,425</td><td>One-time</td><td><span class="pill pr">Escalate — funding source</span></td><td>Soot removal / chimney cleaning (10/12 invoice) paid 11/18 from operating, coded to capital chimney project. Confirm funding source and any unit chargebacks.</td></tr>
@@ -1195,7 +1227,7 @@ input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px}
       <tr><td>Elevated (matter continues)</td><td class="r warn">$50,000–$75,000</td><td>If the bankruptcy matter keeps billing at the current pace, or a new matter arises</td></tr>
       <tr><td>FY27 YTD through Nov</td><td class="r red">$96,484 paid / $125,577 incurred</td><td>5C bankruptcy (active) + general + certiorari</td></tr>
     </tbody></table>
-    <p class="note">The $12,420 and $29,093 invoices show the bankruptcy matter is not yet winding down. Get Braverman's cost-to-complete before fixing the FY28 legal assumption in FY28 Planning.</p>
+    <p class="note">The $12,420 and $29,093 invoices show the bankruptcy matter is not yet winding down. Get Braverman's cost-to-complete before fixing the FY28 legal assumption in the FY28 Budget tab.</p>
   </div>
 </div>
 
@@ -1353,8 +1385,13 @@ function fcRecalc26(){
   window.fc26Dec={capOne:coA[coA.length-1],idbMM:mmA[mmA.length-1],idbEscrow:FC_OPEN.idbEscrow+FC_ESCROW_REB*FC_MONTHS_26.length-FC_RETAX_26.reduce((s,v)=>s+v,0),flagstar:FC_OPEN.flagstar};
 }
 
+// ===== FY28 BUDGET BASES =====
+const B28_BASE={payroll:169362,util:105000,rm:34453,ins:32800}; // FY27 budget; FY26 actual; FY27 budget + Swiftlane $2,115 + 8.875% tax; FY27 budget
+const B28_APR27=93262.52; // Apr 2027 instalment: (3,006,770 x 12.423% - 2 x 93,503 already billed) / 2
+const B28_DEBT=111625;
+const b28v=(id,d)=>{const v=parseFloat(document.getElementById(id).value);return isNaN(v)?d:v;};
 function fcUpdateLabel(key){
-  const bases={retax:375000,payroll:159000,util:105000,rm:32000};
+  const bases=B28_BASE;
   const v=parseFloat(document.getElementById('fa-'+key).value);
   const lbl=document.getElementById('fal-'+key);
   lbl.textContent=(v>=0?'+':'')+v.toFixed(1)+'%';
@@ -1365,24 +1402,30 @@ function fcUpdateLabel(key){
 
 function fcRecalc27(){
   const start=window.fc26Dec||FC_OPEN;
-  const retax27=375000*(1+parseFloat(document.getElementById('fa-retax').value)/100);
-  const payroll27=159000*(1+parseFloat(document.getElementById('fa-payroll').value)/100)+(parseFloat(document.getElementById('fa-doorman').value)||0);
-  const util27=105000*(1+parseFloat(document.getElementById('fa-util').value)/100);
-  const rm27=32000*(1+parseFloat(document.getElementById('fa-rm').value)/100);
-  const admin27=parseFloat(document.getElementById('fa-legal').value)||99000;
-  const other27=parseFloat(document.getElementById('fa-other')?.value)||38200; // insurance + supplies + corp taxes
+  const retaxQ=b28v('fa-av',0)*b28v('fa-taxrate',0)/100/4;
+  const retax27=B28_APR27+3*retaxQ;
+  const raises27=b28v('fa-doorman',0);
+  const payroll27=B28_BASE.payroll*(1+b28v('fa-payroll',0)/100)+raises27;
+  const util27=B28_BASE.util*(1+b28v('fa-util',0)/100);
+  const rm27=B28_BASE.rm*(1+b28v('fa-rm',0)/100);
+  const ins27=B28_BASE.ins*(1+b28v('fa-ins',0)/100);
+  const mgmt27=b28v('fa-mgmt',0),legal27=b28v('fa-legal',0),adm27=b28v('fa-admin',0);
+  const admin27=mgmt27+legal27+adm27;
+  const supTax27=b28v('fa-other',0);
+  const other27=ins27+supTax27;
+  const othInc=b28v('fa-otherinc',0);
   const capex27=parseFloat(document.getElementById('fa-capex').value)||0;
   const flip27=parseFloat(document.getElementById('fa-flip').value)||0;
   const buffer=parseFloat(document.getElementById('fa-buffer').value)||400000;
   const icMo=(document.getElementById('fc-ic')&&document.getElementById('fc-ic').checked)?(parseFloat(document.getElementById('fc-ic-mo').value)||0):0;
   const admin27T=admin27+icMo*12;
-  const totalExp27=retax27+payroll27+util27+rm27+admin27T+other27+111625;
+  const totalExp27=retax27+payroll27+util27+rm27+admin27T+other27+B28_DEBT;
   // Special assessment ended June 2026 — FY28 has no assessment unless board approves a new one
   const newAssessMo=parseFloat(document.getElementById('fa-new-assess')?.value)||0;
   const assess27=newAssessMo*12;
   const startTotal=start.capOne+start.idbMM+start.idbEscrow+start.flagstar;
   // capex27 excluded from maintNeed: capital projects are IDB MM-funded, not maintenance-funded
-  const maintNeed12Raw=buffer-startTotal+totalExp27-assess27-2500*12-flip27;
+  const maintNeed12Raw=buffer-startTotal+totalExp27-assess27-othInc*12-flip27;
   const floorHit=maintNeed12Raw<60000*12;
   const maintNeed12=floorHit?60000*12:maintNeed12Raw;
   const maintMo=maintNeed12/12;
@@ -1401,14 +1444,13 @@ function fcRecalc27(){
   const utilShape=[8000,7000,5500,5000,5000,8500,8000,7000,5500,5000,5000,9000];
   const utilSum=utilShape.reduce((a,b)=>a+b,0);
   const util27A=utilShape.map(v=>v*util27/utilSum); // scaled so the months add up to the annual utilities budget
-  const retaxQ=retax27/4;
   const escR=retax27/12;
   // RE tax quarterly payments fall in Apr(i2), Jul(i5), Oct(i8), Jan(i11) in FY28
-  const retaxMos=[0,0,retaxQ,0,0,retaxQ,0,0,retaxQ,0,0,retaxQ];
+  const retaxMos=[0,0,B28_APR27,0,0,retaxQ,0,0,retaxQ,0,0,retaxQ];
   let co=start.capOne,mm=start.idbMM+flip27,esc=start.idbEscrow;
   const totA=[],mmA=[];
   for(let i=0;i<12;i++){
-    co+=(maintMo+2500)-(payroll27/12+util27A[i]+rm27/12+admin27T/12+other27/12+111625/12+escR);
+    co+=(FC_MAINT_MO+othInc)-(payroll27/12+util27A[i]+rm27/12+admin27T/12+other27/12+111625/12+escR);
     mm+=newAssessMo-(i===0?capex27:0); // assessment = board-approved new assessment only (default 0)
     esc+=escR-retaxMos[i];
     totA.push(Math.round(co+mm+esc+start.flagstar));
@@ -1421,42 +1463,47 @@ function fcRecalc27(){
     {label:'IDB MM',data:mmA,borderColor:'#38c172',backgroundColor:'transparent',tension:.3,borderWidth:2,pointRadius:3,borderDash:[4,2]},
     {label:'Buffer',data:Array(12).fill(buffer),borderColor:'#f5a623',backgroundColor:'transparent',borderDash:[6,3],borderWidth:1.5,pointRadius:0}
   ]},options:fc27ChOpts});}catch(ex){console.warn('FY27 chart error:',ex.message);}
-  const bRows=[
-    {cat:'Maintenance Income',fy26:-(FC_MAINT_MO*12),fy27:-(maintMo*12),inc:true,note:'FY28 at the calculated "Required" rate below, not a proposal'},
-    {cat:'Special Assessment (→ IDB MM)',fy26:-119169,fy27:assess27>0?-assess27:0,inc:true,note:assess27===0?'FY27 actual Feb–Jun; ended Jun 2026':'New board-approved assessment',separator:true},
-    {cat:'Real Estate Taxes',fy26:375000,fy27:retax27},
-    {cat:'Payroll & Benefits',fy26:159000,fy27:payroll27},
-    {cat:'Utilities',fy26:105000,fy27:util27},
-    {cat:'Repairs & Maintenance',fy26:32000,fy27:rm27},
-    {cat:'Admin & Legal',fy26:69550,fy27:admin27T,note:'FY27 budget; actual YTD $162K'},
-    {cat:'Insurance, Supplies & Corp. Taxes',fy26:38200,fy27:other27},
-    {cat:'Debt Service',fy26:111625,fy27:111625},
+  document.getElementById('fae-retax').textContent=fcFmt(retax27);
+  const incCur=(FC_MAINT_MO+othInc)*12, gap=totalExp27-incCur, bePct=gap/(FC_MAINT_MO*12)*100, beRate=(FC_MAINT_MO*12+gap)/12/FC_UNITS;
+  const set=(id,t)=>{document.getElementById(id).textContent=t;};
+  const sgn=n=>Math.round(n)===0?'—':(n>0?'+':'−')+fcFmt(Math.abs(n));
+  set('b28-exp',fcFmt(totalExp27));set('b28-exp-sub',sgn(totalExp27-891087)+' vs FY27 budget of $891,087');
+  set('b28-inc',fcFmt(incCur));
+  set('b28-gap-lbl',gap>0?'Shortfall':'Surplus');set('b28-gap',fcFmt(Math.abs(gap)));
+  document.getElementById('b28-gap').className='val '+(gap>0?'red':'green');
+  set('b28-be',(bePct>=0?'+':'−')+Math.abs(bePct).toFixed(1)+'%');set('b28-be-sub',sgn((beRate-FC_MAINT_MO/FC_UNITS))+' per unit per month on average');
+  // [line, basis, FY26 actual, FY27 budget, FY27 YTD Nov, FY27 forecast, FY28 draft, status]
+  const H='<span class="pill pb">Partial input</span>',W='<span class="pill pw">Awaiting</span>',PL='<span class="pill pm">Placeholder</span>',BD='<span class="pill pm">Board</span>',C='<span class="pill pg">Contract</span>';
+  const L=[
+    ['Real Estate Taxes','12.423% × taxable value; 2027/28 value estimated',354246,371000,275413,369413,retax27,H],
+    ['Payroll & Benefits','FY27 budget: full staffing, current wages'+(raises27?' + raises':''),159231,169362,131470,159084,payroll27,BD],
+    ['Utilities','FY26 actual, adjusted by the slider',105091,99200,76884,95184,util27,W],
+    ['Insurance','FY27 budget, adjusted by the slider; base unconfirmed',23,32800,7122,32800,ins27,H],
+    ['Management Fee','Held at $3,750/mo',42000,45000,37500,45000,mgmt27,W],
+    ['Legal','Before any 5C recovery',43473,5500,96484,126409,legal27,PL],
+    ['Other Professional & Admin','Includes $10,000 for engineering, unbudgeted in FY27',20486,19050,28257,33195,adm27+icMo*12,PL],
+    ['Repairs & Maintenance','FY27 budget + Swiftlane; light vs the FY27 run-rate',30646,32150,49008,56166,rm27,PL],
+    ['Supplies & Corp. Taxes','FY27 budget',6211,5400,1150,1850,supTax27,PL],
+    ['Debt Service','Interest-only',111625,111625,93021,111625,B28_DEBT,C],
   ];
-  const opRows=bRows;
-  const totE26=opRows.filter(r=>r.fy26>0).reduce((s,r)=>s+r.fy26,0);
-  const totE27=opRows.filter(r=>r.fy27>0).reduce((s,r)=>s+r.fy27,0);
-  document.getElementById('fc27-budget-tbody').innerHTML=bRows.map(r=>{
-    const d=r.inc?Math.abs(r.fy27)-Math.abs(r.fy26):r.fy27-r.fy26; // income: positive = more income
-    const good=r.inc?d>=0:d<=0;
-    const isZero=r.fy26===0&&r.fy27===0;
-    const fy27disp=r.inc&&r.fy27===0?'<span class="muted">$0 — ended</span>':fcFmt(Math.abs(r.fy27))+(r.inc?' (income)':'');
-    const row=`<tr${r.note?` title="${r.note.replace(/"/g,"&quot;")}"`:''}><td>${r.cat}${r.note?` <span class="muted" style="font-size:10px">(${r.note})</span>`:''}</td><td class="r muted">${fcFmt(Math.abs(r.fy26))}${r.inc?' (income)':''}</td><td class="r">${fy27disp}</td><td class="r ${isZero?'':good?'green':'warn'}">${isZero?'—':(d>=0?'+':'−')+fcFmt(Math.abs(d))}</td><td class="r muted">${r.inc?'income':fcFmt(r.fy27/12/FC_UNITS)}</td></tr>`;
-    const sep=r.separator?`<tr><td colspan="5" style="padding:0;border-bottom:2px solid var(--border)"></td></tr>`:'';
-    return row+sep;
-  }).join('')
-  +`<tr style="border-top:2px solid var(--border);font-weight:700"><td>Total Operating Expenses</td><td class="r muted">${fcFmt(totE26)}</td><td class="r">${fcFmt(totE27)}</td><td class="r ${totE27>totE26?'warn':'green'}">${totE27>totE26?'+':''}${fcFmt(totE27-totE26)}</td><td class="r muted">${fcFmt(totE27/12/FC_UNITS)}</td></tr>`
-  +`<tr style="background:rgba(79,142,247,.03)"><td colspan="5" style="font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);padding:6px 9px;font-weight:700">Capital Spend — funded from IDB MM (not operating expenses)</td></tr>`
-  +`<tr><td>Capital Projects (LL11 draws + other)</td><td class="r muted">${fcFmt(112566)} <span style="font-size:10px">(LL11 est.)</span></td><td class="r">${capex27>0?fcFmt(capex27):'<span class="muted">$0 (none planned)</span>'}</td><td class="r muted">—</td><td class="r muted">IDB MM funded</td></tr>`;
-  const scens=[{l:'No increase (hold '+fcFmt(CUR_RATE)+')',r:CUR_RATE},{l:'Modest +2%',r:Math.round(CUR_RATE*1.02)},{l:'Moderate +5%',r:Math.round(CUR_RATE*1.05)},{l:'Required (calculated)',r:Math.ceil(perUnit),h:true},{l:'+10%',r:Math.round(CUR_RATE*1.10)}];
+  const T=k=>L.reduce((a,r)=>a+r[k],0);
+  const cell=(n)=>`<td class="r">${fcFmt(n)}</td>`;
+  const dif=(d,badUp)=>`<td class="r ${Math.round(d)===0?'muted':(d>0)===badUp?'warn':'green'}">${sgn(d)}</td>`;
+  const inc26=930792,inc27=897813,incY=895266,inc27F=895266+897813-746579;
+  document.getElementById('b28-tbody').innerHTML=L.map(r=>`<tr><td><strong>${r[0].replace(/&/g,'&amp;')}</strong><div class="muted" style="font-size:10.5px">${r[1]}</div></td>${cell(r[2])}${cell(r[3])}${cell(r[4])}${cell(r[5])}<td class="r"><strong>${fcFmt(r[6])}</strong></td>${dif(r[6]-r[3],true)}<td>${r[7]}</td></tr>`).join('')
+   +`<tr style="border-top:2px solid var(--border);font-weight:700"><td>Total Expenses</td>${cell(T(2))}${cell(T(3))}${cell(T(4))}${cell(T(5))}${cell(T(6))}${dif(T(6)-T(3),true)}<td></td></tr>`
+   +`<tr><td><strong>Income at Current Rate</strong><div class="muted" style="font-size:10.5px">Excludes assessments; FY26 and FY27 include one-offs</div></td>${cell(inc26)}${cell(inc27)}${cell(incY)}${cell(inc27F)}<td class="r"><strong>${fcFmt(incCur)}</strong></td>${dif(incCur-inc27,false)}<td>${BD}</td></tr>`
+   +`<tr style="font-weight:700"><td>Surplus / (Shortfall)</td>${[inc26-T(2),inc27-T(3),incY-T(4),inc27F-T(5),incCur-T(6)].map(n=>`<td class="r ${n<0?'red':'green'}">${n<0?'('+fcFmt(-n)+')':fcFmt(n)}</td>`).join('')}<td></td><td></td></tr>`;
+  const scens=[{l:'No increase (hold '+fcFmt(CUR_RATE)+')',r:CUR_RATE},{l:'Modest +2%',r:Math.round(CUR_RATE*1.02)},{l:'Moderate +5%',r:Math.round(CUR_RATE*1.05)},{l:'Break-even on draft budget',r:Math.ceil(beRate),h:true},{l:'Draws cash down to buffer',r:Math.ceil(perUnit)},{l:'+10%',r:Math.round(CUR_RATE*1.10)}];
   document.getElementById('fc27-scenario-tbody').innerHTML=scens.map(s=>{
     const mo=s.r*FC_UNITS;
-    const ye=startTotal+(mo+2500)*12-totalExp27+assess27+flip27;
+    const ye=startTotal+(mo+othInc)*12-totalExp27+assess27+flip27;
     const ok=ye>=buffer;
     return`<tr ${s.h?'style="background:rgba(79,142,247,.06)"':''}><td>${s.h?'<strong>':''}${s.l}${s.h?'</strong>':''}</td><td class="r ${s.h?'':''}"><strong>${fcFmt(s.r)}</strong></td><td class="r">${fcFmt(mo)}</td><td class="r muted">${fcFmt(s.r*12)}</td><td class="r ${ok?'green':'warn'}">${fcFmt(ye)}</td><td><span class="pill ${ok?'pg':'pw'}">${ok?'Above buffer':'Below buffer'}</span></td></tr>`;
   }).join('');
 }
 
-['retax','payroll','util','rm'].forEach(fcUpdateLabel);
+['ins','payroll','util','rm'].forEach(fcUpdateLabel);
 fcRecalc26();
 setTimeout(fcRecalc27, 150);
 
